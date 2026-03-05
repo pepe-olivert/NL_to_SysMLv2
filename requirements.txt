@@ -1,0 +1,8 @@
+langchain
+requests
+openai
+pandas
+sentence-transformers
+antlr4-python3-runtime
+langchain_community
+streamlit
